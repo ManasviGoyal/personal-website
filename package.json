@@ -1,0 +1,50 @@
+{
+  "name": "manasvi-space-time-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Manasvi Space-Time Explorer - a cinematic interactive portfolio.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "setup": "rm -rf node_modules package-lock.json .next && npm install && node -e \"console.log('react',require('react/package.json').version);console.log('fiber',require('@react-three/fiber/package.json').version);console.log('drei',require('@react-three/drei/package.json').version);\" && npm run build"
+  },
+  "overrides": {
+    "react": "$react",
+    "react-dom": "$react-dom"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.0.6",
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@vercel/kv": "^3.0.0",
+    "clsx": "2.1.1",
+    "d3-geo": "^3.1.1",
+    "framer-motion": "11.15.0",
+    "gsap": "3.12.7",
+    "howler": "2.2.4",
+    "maath": "0.10.8",
+    "next": "15.5.19",
+    "postprocessing": "6.37.7",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-simple-maps": "^3.0.0",
+    "three": "0.174.0",
+    "topojson-client": "^3.1.0",
+    "zustand": "5.0.3"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.12",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.174.0",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.5.19",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.2"
+  }
+}

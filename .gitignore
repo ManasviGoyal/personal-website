@@ -1,0 +1,53 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# next.js
+/.next/
+/out/
+
+# production / deploy
+/build
+.vercel
+
+# misc
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.pem
+
+# debug / logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# local env files (keep .env.example committed as a template)
+.env
+.env*.local
+
+# local travel-log fallback (used when Vercel KV is not configured)
+.travel-log.json
+
+# typescript / tooling
+*.tsbuildinfo
+.eslintcache
+
+# testing
+/coverage
+
+# editor / IDE (optional local settings only)
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~

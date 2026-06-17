@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #02030a;
+  color: #e8ecff;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-display);
+}
+
+#__next,
+main {
+  height: 100%;
+  width: 100%;
+}
+
+::selection {
+  background: rgba(54, 224, 255, 0.35);
+  color: #fff;
+}
+
+/* Slim cosmic scrollbar (recruiter mode panels) */
+.scroll-cosmic::-webkit-scrollbar {
+  width: 8px;
+}
+.scroll-cosmic::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+.scroll-cosmic::-webkit-scrollbar-thumb {
+  background: linear-gradient(#36e0ff, #9d6bff);
+  border-radius: 999px;
+}
+
+/* HUD utility classes */
+.hud-text {
+  font-family: var(--font-mono);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.glass {
+  background: rgba(8, 12, 32, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(120, 160, 255, 0.18);
+}
+
+.glass-strong {
+  background: rgba(6, 10, 26, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(120, 160, 255, 0.22);
+}
+
+.text-glow {
+  text-shadow: 0 0 18px rgba(54, 224, 255, 0.55);
+}
+
+.text-glow-violet {
+  text-shadow: 0 0 22px rgba(157, 107, 255, 0.6);
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(80, 140, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(80, 140, 255, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.scanline {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(54, 224, 255, 0.05) 50%,
+    transparent 100%
+  );
+  height: 30%;
+}
+
+.vignette {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    transparent 45%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+}
+
+.corner-bracket::before,
+.corner-bracket::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: rgba(54, 224, 255, 0.7);
+}
+.corner-bracket::before {
+  top: 0;
+  left: 0;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+.corner-bracket::after {
+  bottom: 0;
+  right: 0;
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
